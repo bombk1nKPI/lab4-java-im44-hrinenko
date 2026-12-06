@@ -9,7 +9,8 @@ package ua.kpi.comsys.vthreads;
  * @param totalTimeMs            wall-clock duration of the phase
  * @param throughput             completed requests per second
  * @param latency                end-to-end latency (submit to completion, including queueing)
- * @param avgProcessingMs        mean {@link ScoringVerdict#processingTimeMs()} (service time)
+ * @param avgProcessingMs        mean {@link ScoringVerdict#processingTimeMs()}: time inside the
+ *                               engine (for CompletableFuture it includes I/O pool queueing)
  * @param baselineThreads        live JVM threads before the engine was created
  * @param peakThreads            {@code ThreadMXBean.getPeakThreadCount()} during the run
  * @param startedPlatformThreads platform threads started from engine creation to phase end

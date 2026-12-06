@@ -26,7 +26,7 @@ public final class BenchmarkReport {
                 format("    Throughput ............. %.2f ops/sec", result.throughput()),
                 format("    Latency, end-to-end .... p50 = %.1f ms | p95 = %.1f ms | p99 = %.1f ms"
                         + " | max = %.1f ms", latency.p50(), latency.p95(), latency.p99(), latency.max()),
-                format("    Avg processing time .... %.1f ms (inside evaluateRequest, no queueing)",
+                format("    Avg processing time .... %.1f ms (ScoringVerdict.processingTimeMs, mean)",
                         result.avgProcessingMs()),
                 format("    Platform threads ....... peak = %d (baseline %d), started by approach = %d",
                         result.peakThreads(), result.baselineThreads(), result.startedPlatformThreads()),
