@@ -9,6 +9,7 @@ import java.util.Locale;
  */
 public enum ScoringApproach {
 
+    /** Fixed {@code ThreadPoolExecutor} of platform threads. */
     THREAD_POOL("ThreadPool", "threadpool", "tp") {
         @Override
         public ConcurrentScoringEngine create(List<CreditAgency> agencies, int platformPoolSize,
@@ -17,6 +18,7 @@ public enum ScoringApproach {
         }
     },
 
+    /** Non-blocking {@code CompletableFuture} pipeline on a platform I/O pool. */
     COMPLETABLE_FUTURE("CompletableFuture", "completablefuture", "cf") {
         @Override
         public ConcurrentScoringEngine create(List<CreditAgency> agencies, int platformPoolSize,
@@ -25,6 +27,7 @@ public enum ScoringApproach {
         }
     },
 
+    /** One virtual thread per request and per agency call. */
     VIRTUAL_THREADS("VirtualThreads", "virtual", "vt") {
         @Override
         public ConcurrentScoringEngine create(List<CreditAgency> agencies, int platformPoolSize,

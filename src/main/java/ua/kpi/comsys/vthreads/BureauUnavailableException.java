@@ -8,9 +8,11 @@ import java.io.Serial;
  */
 public class BureauUnavailableException extends RuntimeException {
 
+    /** Serialization version. */
     @Serial
     private static final long serialVersionUID = 1L;
 
+    /** Name of the agency that could not be reached (serializable state). */
     private final String agencyName;
 
     /**

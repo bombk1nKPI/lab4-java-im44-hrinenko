@@ -20,9 +20,13 @@ public final class CreditRequestValidator {
     /** Ukrainian individual tax number: exactly 10 ASCII digits. */
     private static final Pattern TAX_ID_PATTERN = Pattern.compile("\\d{10}");
 
+    /** Minimum requested amount, UAH (inclusive). */
     public static final BigDecimal MIN_AMOUNT = new BigDecimal("1000.00");
+    /** Maximum requested amount, UAH (inclusive). */
     public static final BigDecimal MAX_AMOUNT = new BigDecimal("1000000.00");
+    /** Minimum credit term, months (inclusive). */
     public static final int MIN_TERM_MONTHS = 1;
+    /** Maximum credit term, months (inclusive). */
     public static final int MAX_TERM_MONTHS = 120;
 
     private CreditRequestValidator() {

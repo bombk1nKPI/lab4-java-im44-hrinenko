@@ -11,6 +11,7 @@ import java.util.concurrent.atomic.LongAdder;
  */
 public abstract class AbstractScoringEngine implements ConcurrentScoringEngine {
 
+    /** Agencies polled for every request (immutable). */
     protected final List<CreditAgency> agencies;
     private final LongAdder failSafeRejections = new LongAdder();
     private final AtomicBoolean closed = new AtomicBoolean();

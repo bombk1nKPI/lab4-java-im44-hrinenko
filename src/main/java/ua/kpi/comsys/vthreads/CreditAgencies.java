@@ -7,8 +7,11 @@ import java.util.List;
  */
 public final class CreditAgencies {
 
+    /** Credit history bureau. */
     public static final String CREDIT_HISTORY = "Bureau CreditHistory";
+    /** Bank's internal scoring model. */
     public static final String BANK_INTERNAL_SCORING = "BankInternalScoring";
+    /** Registry of blacklisted borrowers. */
     public static final String BLACKLIST_REGISTRY = "BlacklistRegistry";
 
     /** One retry after the first failure. */
